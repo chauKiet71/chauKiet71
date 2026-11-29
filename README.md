@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://lechaukiet.com"><img src="https://img.shields.io/badge/Portfolio-lechaukiet.com-3A120D?style=for-the-badge&labelColor=E8C46A&logoColor=3A120D&logo=googlechrome" alt="Portfolio" /></a>
   <a href="mailto:lck.dev7014@gmail.com"><img src="https://img.shields.io/badge/Email-lck.dev7014-3A120D?style=for-the-badge&labelColor=E8C46A&logoColor=3A120D&logo=gmail" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-collaborations-3A120D?style=for-the-badge&labelColor=E8C46A" alt="Open to collaborations" />
 </p>
 
 ---
